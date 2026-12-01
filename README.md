@@ -1,6 +1,6 @@
 # 👋 Hi, I'm AbulQasim Ansari
 
-Full-Stack Developer with 4+ years of experience designing, developing, and deploying scalable web applications and RESTful APIs. Specializes in PHP (Laravel) and Node.js (Express.js), with strong experience in backend architecture, database design, cloud deployment, and secure authentication. Focused on building reliable, high-performance systems, optimizing application efficiency, and delivering production-ready solutions in collaboration with cross-functional teams.
+Backend Developer with 4+ years of experience designing, developing, and deploying scalable web applications and RESTful APIs. Specializes in PHP (Laravel) and Node.js (Express.js), with strong experience in backend architecture, system design, cloud deployment, and secure authentication. Focused on building reliable, high-performance systems, optimizing application efficiency, and delivering production-ready solutions in collaboration with cross-functional teams.
 
 📍 Bhiwandi, Thane, Maharashtra, India  
 📧 abulqasimansari842@gmail.com
@@ -10,11 +10,11 @@ Full-Stack Developer with 4+ years of experience designing, developing, and depl
 
 ## 🧑‍💻 About Me
 
-I’m a **Full-Stack Web Developer (Backend-Focused)** with **4+ years of hands-on experience** building scalable, secure, and production-ready web applications.
+I’m a **Backend Developer** with **4 years of hands-on experience** building scalable, secure, and production-ready web applications.
 
 I specialize in **Backend Development** using **PHP (Laravel)**, "CodeIgniter4" and **Node.js (Express)**, with strong experience in designing **RESTful APIs**, authentication systems, and clean, maintainable architectures.
 
-On the **Frontend**, I work confidently with **HTML5**, **CSS3**, **JavaScript**, **React.js**, **Bootstrap**, **Tailwind CSS**, and **EJS**, focusing on smooth API integration and responsive, functional user interfaces.
+On the **Frontend**, I work confidently with **HTML5**, **CSS3**, **JavaScript**, **React.js**, and **Bootstrap**, focusing on smooth API integration and responsive, functional user interfaces.
 
 I have hands-on experience with **Databases** such as **MySQL** and **MongoDB**, and I enjoy building systems that are optimized for performance and scalability.
 
@@ -38,11 +38,11 @@ I’ve successfully delivered **10+ real-world projects**, including food delive
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
+<!--![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)-->
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white)
-![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
+<!-- [EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)-->
 ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
 
 ### 🗄️ Databases
